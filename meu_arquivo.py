@@ -6,8 +6,8 @@ class TV: ##CLASSE
         self.canal = 'Netflix'
         self.volume = 10
 
-    def mudar_canal(self): ##Isso é um METODO.
-        self.canal = 'Disney+'
+    def mudar_canal(self, novo_canal): ##Isso é um METODO.
+        self.canal = novo_canal
 
 
 
@@ -19,7 +19,8 @@ print(tv_sala.cor)
 print(f" A cor da minha TV do quarto é: {tv_quarto.cor}")
 print(f"O volume da minha TV é: {tv_sala.volume}")
 
-tv_sala.mudar_canal() ##Se tem parenteses no final( ) então você esta usando um metodo, e se não tem os ( ) então você esta utilizando um atributo.
+tv_sala.mudar_canal()   ##Se tem parenteses no final( ) então você esta usando um metodo, e se não tem os ( ) então você esta utilizando um atributo.
+
 
 tv_quarto.cor = "Azul" ##Mudei o atributo de uma das minhas instancias.
 
